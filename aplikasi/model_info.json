@@ -1,0 +1,67 @@
+{
+  "app_id": "app.bpjs.mobile",
+  "tanggal": "2026-12-02",
+  "model": "LR",
+  "model_nama": "Logistic Regression",
+  "n_total": 3526,
+  "n_train": 2820,
+  "n_test": 706,
+  "kelas": [
+    "negatif",
+    "positif"
+  ],
+  "cv": {
+    "NB": {
+      "mean": 0.8825261649512942,
+      "std": 0.024469365031814055
+    },
+    "LR": {
+      "mean": 0.9037775183895655,
+      "std": 0.011331831423071528
+    }
+  },
+  "test": {
+    "accuracy": 0.9079320113314447,
+    "macro_f1": 0.9053320598167705
+  },
+  "kata_penting": {
+    "positif": [
+      "mudah",
+      "bantu",
+      "bagus",
+      "sangat",
+      "mantap",
+      "cepat",
+      "sangat bantu",
+      "layan",
+      "emojipositif",
+      "oke",
+      "jkn",
+      "manfaat",
+      "moga",
+      "alhamdulillah",
+      "cukup"
+    ],
+    "negatif": [
+      "aplikasi",
+      "tidak",
+      "susah",
+      "mau",
+      "error",
+      "padahal",
+      "sulit",
+      "verifikasi",
+      "buruk",
+      "nomor",
+      "ribet",
+      "otp",
+      "daftar",
+      "bikin",
+      "terus"
+    ]
+  },
+  "versi": {
+    "python": "3.15.0",
+    "scikit-learn": "1.9.1"
+  }
+}
