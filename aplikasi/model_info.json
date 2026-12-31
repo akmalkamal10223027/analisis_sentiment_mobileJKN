@@ -1,67 +1,67 @@
 {
   "app_id": "app.bpjs.mobile",
-  "tanggal": "2026-12-02",
+  "tanggal": "2026-12-29",
   "model": "LR",
   "model_nama": "Logistic Regression",
-  "n_total": 3526,
-  "n_train": 2820,
-  "n_test": 706,
+  "n_total": 3770,
+  "n_train": 3016,
+  "n_test": 754,
   "kelas": [
     "negatif",
     "positif"
   ],
-  "cv": {
+  "test": {
+    "accuracy": 0.903183023872679,
+    "macro_f1": 0.9021626877265205
+  },
+  "perbandingan": {
     "NB": {
-      "mean": 0.8825261649512942,
-      "std": 0.024469365031814055
+      "accuracy": 0.8846153846153846,
+      "macro_f1": 0.8815653351387949
     },
     "LR": {
-      "mean": 0.9037775183895655,
-      "std": 0.011331831423071528
+      "accuracy": 0.903183023872679,
+      "macro_f1": 0.9021626877265205
     }
   },
-  "test": {
-    "accuracy": 0.9079320113314447,
-    "macro_f1": 0.9053320598167705
+  "versi": {
+    "python": "3.11.9",
+    "scikit-learn": "1.9.1"
   },
   "kata_penting": {
     "positif": [
+      "membantu",
       "mudah",
-      "bantu",
       "bagus",
-      "sangat",
-      "mantap",
       "cepat",
-      "sangat bantu",
-      "layan",
-      "emojipositif",
-      "oke",
+      "baik",
+      "memudahkan",
+      "mantap",
+      "bermanfaat",
+      "mempermudah",
+      "good",
+      "ok",
       "jkn",
-      "manfaat",
-      "moga",
       "alhamdulillah",
-      "cukup"
+      "terbantu",
+      "terimakasih"
     ],
     "negatif": [
       "aplikasi",
-      "tidak",
+      "ga",
       "susah",
-      "mau",
       "error",
+      "aja",
+      "mau",
+      "gak",
       "padahal",
-      "sulit",
-      "verifikasi",
-      "buruk",
-      "nomor",
-      "ribet",
-      "otp",
       "daftar",
-      "bikin",
-      "terus"
+      "verifikasi",
+      "eror",
+      "tidak",
+      "mempersulit",
+      "apk",
+      "otp"
     ]
-  },
-  "versi": {
-    "python": "3.15.0",
-    "scikit-learn": "1.9.1"
   }
 }
